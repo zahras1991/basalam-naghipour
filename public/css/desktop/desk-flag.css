@@ -1,0 +1,12 @@
+.flag{
+    width:85%;
+    /* height: 231.3px; */
+    margin:62px auto 62px;
+
+}
+.flag img{
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+   
+}

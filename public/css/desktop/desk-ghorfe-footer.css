@@ -1,0 +1,49 @@
+.ghorfe-footer{
+    margin-top: 0!important;
+    padding-top: 0!important;
+}
+
+     .ghorfe-footer .accordion-button::after{
+        margin-left:0;
+        margin-right:auto;
+        background-size: .8rem;
+        width: .8rem;
+        height: .8rem;
+       
+      
+          
+       
+      }
+      .ghorfe-footer .accordion-button{
+
+          font-size: 16px;
+        font-weight:600;
+        color: rgba(0, 0, 0, 0.692);
+      }
+      .ghorfe-footer .accordion-collapse{
+          font-size: 16px;
+        font-weight:500;
+        color:#3d3d4e;
+        text-align: right;
+      }
+      .ghorfe-footer .accordion-button:not(.collapsed){
+          margin-left:0;
+        margin-right: auto;
+        background-color: unset;
+         color: rgba(0, 0, 0, 0.692);
+      
+
+
+
+       }
+       .ghorfe-footer .accordion-item{
+        border: unset;
+        border-bottom: 1px solid #dee2e6;
+        border-radius: 0!important;
+       }
+       .ghorfe-footer .accordion-button:focus{
+       
+        outline:none!important;
+        box-shadow:none!important;
+       }
+       

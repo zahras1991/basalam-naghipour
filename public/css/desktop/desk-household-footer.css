@@ -1,0 +1,14 @@
+.baners {
+    width: 90%!important;
+    margin: 0 auto!important;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+
+}
+.baners img {
+    width: 100%;
+    height:203.2px;
+   margin-top:32px;
+    
+}

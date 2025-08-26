@@ -1,0 +1,127 @@
+.containerr {
+  /* margin-top:90px; */
+  margin-bottom: 100px;
+  padding-bottom: 60px;
+  border-bottom: 1px solid rgba(201, 195, 195, 0.205);
+  background-color: #f3f3f4;
+  width:95%;
+
+  margin: 0 auto;
+  justify-content: center;
+
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  row-gap:10px;
+  /* align-content: space-between; */
+  position: relative;
+}
+.containerr .odd {
+  width: 16%;
+
+  background-color: #f3f3f4;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1.5fr 1fr ;
+  gap: 10px;
+  padding: 0 10px;
+}
+.containerr .odd div {
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+ background-color: #f3f3f4;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.containerr .even {
+  width: 16%;
+
+ background-color: #f3f3f4;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 1.5fr;
+  gap: 10px;
+}
+.containerr .even div {
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  background-color: #f3f3f4;
+  border-radius: 15px;
+  overflow: hidden;
+}
+.containerr div div img {
+  width: 100%;
+  object-fit: cover;
+  height: 100%;
+  
+}
+
+.containerr div div .cover{
+  width: 100%;
+  height: 30px;
+  padding: 10px;
+  background:linear-gradient(to top ,rgba(185, 180, 180,.9),rgba(185, 180, 180,0.8),rgba(185, 180, 180, 0.4),rgba(185, 180, 180, 0.1));
+  position: absolute;
+  bottom: 0;
+  z-index: 66666;
+  border-radius:unset;
+  text-align:left;
+  line-height:5px ;
+  color:white;
+
+  
+}
+
+
+.containerr div div .cover span::before{
+   content: "\F06C\00FE0E";
+     font-family: digikala;
+     font-size:20px;
+    
+     color:white;
+}
+
+.containerr .overlay {
+  width: 100%;
+  height: 20%;
+  position: absolute;
+ top:78%;
+  background: linear-gradient(
+    to top,
+    rgba(243, 243, 244, 0.911),
+    rgba(243, 243, 244, 0.911),
+    rgba(243, 243, 244, 0.8),
+    rgba(243, 243, 244, 0.233),
+    rgba(243, 243, 244, 0)
+  );
+  z-index:99999999;
+}
+.containerr .more {
+  width: 150px;
+  height: 45px;
+  background-color: #ff5c35;
+  border-radius: 8px;
+  color: white;
+  position: absolute;
+  top: 98%;
+
+}
+.containerr .more:active {
+  transform: scale(0.9);
+}
+.containerr .more a {
+  display: inline-block;
+  width: 100%;
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  line-height: 45px;
+  font-size: 14px;
+  font-weight: 500;
+}
+

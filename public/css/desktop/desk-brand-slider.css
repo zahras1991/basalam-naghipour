@@ -1,0 +1,71 @@
+  
+  .brand{
+    width:85%;
+    height: 63px;
+  
+    margin: 0 auto;
+    overflow: hidden;
+  }
+  
+ .brand .swiper2 {
+      width: 100%;
+      height: 100%;
+      background-color: #f3f3f4;
+    }
+    .brand .swiper2 .swiper-wrapper{
+      height: 100%;
+      background-color: #f3f3f4;
+    }
+
+   .brand .swiper2 .swiper-slide {
+     overflow: hidden;
+     width:200px;
+     height: 100%;
+      text-align: center;
+      font-size: 14px;
+      background-color:#f3f3f4;
+      display: flex;
+      flex-direction:column;
+    row-gap:5px;
+      align-items: center;
+justify-content: center;
+position: relative;
+
+
+
+    }
+
+  .brand .swiper2 .swiper-slide svg {
+
+      width:32px;
+      height:32px;
+      
+    }
+    .brand .swiper2 .swiper-slide .borderi{
+      
+      background-color: rgba(242, 245, 245, 0);
+      width:100%;
+      height: 30px;
+      border-left:1px solid rgb(233, 230, 230);
+      position: absolute;
+      top:38%;
+    }
+    .brand .swiper2 .swiper-slide a{
+      display: inline-block;
+      width: 100%;
+      text-decoration: none;
+      text-align: center;
+    }
+   .brand .swiper2 .swiper-slide a span{
+    display: inline-block;
+    width:100%;
+    text-align: center;
+    overflow: hidden;
+     white-space:nowrap;
+      text-overflow: ellipsis;
+        font-size:12px;
+        font-weight:400;
+        margin-top: 10px;
+        color: #0d0c22;
+       
+    }

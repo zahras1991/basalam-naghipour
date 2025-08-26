@@ -1,0 +1,347 @@
+footer{
+    background-color: white;
+    width:100%;
+   
+    padding: 30px 10px;
+}
+footer .callme{
+    width:95%;
+   
+    background-color: #f3f3f496;
+    margin: 0 auto;
+    height: 157px;
+
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr ;
+    grid-template-rows: 1fr ;
+    column-gap: 10px;
+    border-radius:10px;
+ 
+    
+
+}
+footer .callme div{
+    width: 100%;
+   
+
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    /* row-gap: 5px; */
+    justify-content: center;
+
+}
+footer .callme div svg , img{
+    width: 32px;
+    height: 32px;
+
+}
+footer .callme div p{
+    white-space: nowrap;
+    font-size: 16px;
+    font-weight: 600px;
+    color:#3d3d4e; 
+}
+/* -------------rel-------------- */
+footer section .rel{
+    width: 95%;
+    margin: 80px auto 0;
+    display: flex;
+    flex-flow: row ;
+    align-content: start;
+    /* column-gap:20px; */
+    justify-content: space-between;
+   
+}
+
+/* ---------basalam svg --------------- */
+footer section .rel .basalam-svg{
+    text-align: center;
+padding-top: 30px;
+padding-left: 10px;
+
+}
+
+/* ---------------basalam دانلود    خریدو فروش      پشتیبانی  -------------- */
+footer section .rel .basalam , .poshtiban , .cell , .social ,.download {
+    padding: 20px;
+  display: flex;
+    flex-flow: column ; 
+    row-gap: 10px;
+
+}
+footer section .rel .basalam p , .poshtiban p , .cell p, .social p , .download p{
+    font-size: 18px;
+    font-weight: 700;
+    color: #252438;
+      margin: 0 0 8px;
+
+}
+
+footer section .rel .basalam a , .poshtiban a , .cell a ,.download a {
+ text-decoration:none;
+ color:#565564;
+ font-style: 16px;
+ font-weight:500;
+}
+
+
+
+
+
+/* -----relaation-------- */
+/* footer .relation{
+    width:83%;
+    height: 179px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+footer .relation div{
+    width:100%;
+    font-size: 18px;
+    font-weight:500;
+    color: #252438;
+    padding:14px 16px 12px;
+    border-bottom: 2px solid rgba(197, 191, 191, 0.247);
+    display: flex;
+    flex-direction: row;
+  
+    align-items: center;
+
+  
+}
+footer .relation div svg{
+    width: 22px;
+    height: 22px;
+    margin-right: auto;
+} */
+/* -------social--------- */
+footer section .rel .social{
+ 
+
+    display: flex;
+    flex-flow:column;
+    align-items: center;
+    justify-content: center;
+
+}
+footer .social a{
+   
+    width:100%;
+    height: 40px;
+ 
+    display: flex;
+    flex-direction: row;
+     align-items: end;
+     justify-content:start;
+     text-decoration: none;
+     color:#565564;
+     column-gap: 30px;
+     line-height: 40px;
+
+ 
+   
+
+    }
+    footer .social a span{
+        text-align: right;
+        vertical-align: middle;
+        width: 100%;
+        height: 100%;
+
+    }
+footer .social a svg{
+    width:40px;
+    height: 40px;
+    vertical-align: bottom;
+  
+}
+
+
+/* ----------bottom footer----------------- */
+footer section .bottom-footer{
+    width:95%;
+    margin: 0 auto;
+    display: flex;
+flex-direction: row;
+
+column-gap: 20px;
+
+ 
+}
+footer .bottom-footer .right{
+    width: 65%;
+}
+footer .bottom-footer .left{
+    display: flex;
+    width:35%;
+    flex-direction: column;
+    row-gap: 30px;
+}
+
+
+
+
+
+
+/* -----email--------- */
+footer .bottom-footer .left .email{
+   
+    margin-top:48px;
+    
+ 
+}
+footer .bottom-footer .left .email p{
+    width: 100%;
+    height: 21px;
+    margin:15px 0;
+    font-size: 16px;
+    font-weight: 500;
+  
+
+
+}
+footer .bottom-footer .left .email section{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:right;
+    column-gap: 10px;
+}
+footer .bottom-footer .left .email section div{
+    display: inline-block;
+    width: 304px;
+    height: 56px;
+
+    border:2px solid #cfced3;
+    border-radius:8px ;
+ 
+
+
+}
+footer .bottom-footer .left .email section div form{
+    width: 100%;
+    height: 100%;
+      border: unset;
+}
+footer  .bottom-footer .left .email section div form input{
+    width: 100%;
+    height: 100%;
+    border: unset;
+      border-radius:8px ;
+      padding: 10px;
+    
+}
+footer .bottom-footer .left .email section div form input::placeholder{
+    font-size: 16px;
+
+    color: rgba(128, 128, 128, 0.575);
+}
+
+footer .bottom-footer .left .email section div form input:focus{
+     outline:2px solid #ff5c35;
+    outline-offset:0px;
+     border-radius:8px ;
+}
+
+
+footer  .bottom-footer .left .email section button{
+    display: inline-block;
+    width: 88px;
+    height:56px;
+    background-color: #ff5c35;
+    color: white;
+      border-radius:8px ;
+      border: unset;
+      transition:2ms;
+      
+      
+}
+footer  .bottom-footer .left .email button:active{
+    transform: scale(.9);
+}
+
+
+/* -------arms---------- */
+footer .bottom-footer .left .arms{
+  
+   
+
+    height: 74px;
+  
+    display: flex;
+    flex-direction: row;
+    column-gap:15px;
+    align-items: center;
+    justify-content:right;
+     grid-column-start:-2;
+    grid-column-end: -1;
+}
+footer .bottom-footer .left .arms div{
+    width:90px;
+    height: 96px;
+    border: 1px solid #e7e7e9;
+    border-radius: 10px;
+    text-align: center;
+  line-height: 96px;
+
+}
+footer .bottom-footer .left .arms div img{
+    width:72px ;
+    height:76px ;
+}
+/* -----article-------- */
+footer .bottom-footer  article {
+    width: 100%;
+    margin: 48px 0 20px;
+      padding: 10px;
+
+
+    } 
+  footer .bottom-footer  article .card{
+    border: unset;
+  }
+   footer .bottom-footer  article .card .clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* لایه هاله */
+footer .bottom-footer  article .card  .fade-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3em; /* ضخامت هاله */
+    background: linear-gradient(to bottom, rgba(255,255,255,0), #ffffff5d);
+    pointer-events: none; /* کلیک‌ناپذیر */
+  }
+footer .bottom-footer  article .card .fade-overlay.hidden {
+    display: none;
+  }
+
+  /* حذف زیرخط از دکمه لینک */
+footer .bottom-footer  article .card .btn-no-underline {
+    text-decoration: none !important;
+    padding: 0;
+  }
+
+  /* چرخش آیکون فلش */
+footer .bottom-footer  article .card .icon-rotate {
+    transition: transform 0.3s ease;
+  }
+footer .bottom-footer  article .card .icon-rotate.up {
+    transform: rotate(180deg);
+  }
+
+
+
+

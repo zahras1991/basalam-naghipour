@@ -1,0 +1,92 @@
+.mute-story{
+   width:85%;
+  
+    margin:15px auto 40px;
+    overflow: hidden;
+}
+.mute-story h2{
+    width: 100%;
+    font-size:16px;
+    font-weight: 700;
+    margin:15px 0;
+}
+/* ------------slider--------------- */
+.mute-story .swiper6 {
+  width: 100%;
+  height:100%;
+ 
+}
+.mute-story .swiper6 .swiper-wrapper{
+  height:80%;
+  /* padding: 16px; */
+
+  display: flex;
+  flex-direction: row;
+
+  padding:0 0 12px;
+
+  
+
+  
+}
+
+.mute-story .swiper6 .swiper-wrapper .swiper-slide{
+    
+background-color:white;
+  border-radius: 16px;
+   width: 100%;
+
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.mute-story .swiper6 .swiper-wrapper .swiper-slide img {
+  display: block;
+height:212px;
+ width:100%;
+
+  
+  object-fit: cover;
+  border-radius: 10px;
+  position:relative;
+
+  
+
+ 
+}
+.mute-story .swiper6 .swiper-wrapper .swiper-slide .one {
+   text-align: right;
+    font-size:12px;
+    font-weight: 700;
+    width: 100%;
+    position: absolute;
+ top:78%;
+ right: 10%;
+
+
+ 
+
+    
+
+}
+.mute-story .swiper6 .swiper-wrapper .swiper-slide .two{
+    text-align: right;
+    font-size:12px;
+    font-weight:500;
+       width: 100%;
+        position: absolute;
+       top:91%;
+       right:10%;
+     
+      
+       
+   
+
+}

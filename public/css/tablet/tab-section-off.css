@@ -1,0 +1,239 @@
+.off {
+  width:75%;
+  height:615px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #f3f3f4;
+  overflow: hidden;
+  position: relative;
+  margin: 0 auto;
+}
+
+.off .main-men {
+  width: 100%;
+  height:535px;
+  background-color: #ff5c35;
+  position: absolute;
+  top: 80px;
+  border-radius: 16px;
+  /* padding: 24px 0; */
+  
+}
+.off  .men {
+  width: 250px;
+  height: 250px;
+  background-color: #ff5c35;
+  border-radius: 50% 50% 0 0;
+
+  position: absolute;
+
+  top:0;
+ left: calc(50% - 250px / 2);
+  text-align: center;
+  padding: 20px;
+}
+.off .caption {
+  width: 100%;
+
+  padding: 0 24px 0;
+  margin: 22px auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 100000;
+}
+.off .caption h2 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #f3f3f4;
+}
+.off .caption span {
+  font-size: 12px;
+  font-weight: 600;
+
+
+}
+.off .caption span svg{
+  width:22px;
+  height:22px;
+  display: inline;
+  vertical-align:bottom;
+}
+/* ------------slider--------------- */
+.swiper3 {
+  width: 100%;
+  height:100%;
+ 
+}
+.swiper3 .swiper-wrapper{
+  height:100%;
+  /* padding: 16px; */
+
+  display: flex;
+  flex-direction: row;
+  /* column-gap: 20px; */
+  padding:0 0 12px;
+  
+
+  
+}
+
+.swiper3  .swiper-wrapper .swiper-slide{
+  height: 85%;
+  background-color:white;
+  border-radius: 16px;
+  padding:10px 12px 28px;
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+   /* row-gap:8px; */
+  position: relative;
+  z-index: 666;
+  overflow: hidden;
+  border: 1px solid white;
+}
+
+.swiper3  .swiper-wrapper .swiper-slide img {
+  width: 152px;
+  height: 152px;
+  display: block;
+
+
+  object-fit: cover;
+  border-radius: 10px;
+  position: relative;
+}
+.swiper3  .swiper-wrapper .swiper-slide .off-news{
+  padding:2px 5px;
+  position: absolute;
+  background-color: #ff5c35;
+  color: #f3f3f4;
+  font-size: 14px;
+  border-radius: 4px;
+  top:6px;
+  right:6px;
+
+}
+
+.swiper3  .swiper-wrapper .swiper-slide h2 {
+  padding: 10px 10px 10px;
+  text-align: right;
+  width:100%;
+  font-size: 16px;
+  font-weight: bold;
+  color: #3d3d4e;
+}
+
+/* one */
+.swiper3  .swiper-wrapper .swiper-slide .one{
+  width: 100%;;
+  font-size: 14px;
+  color: #6e6d7a;
+  display: flex;
+  direction: row;
+  column-gap:3px;
+}
+
+.swiper3  .swiper-wrapper .swiper-slide div svg {
+  width: 20px;
+  height: 20px;
+  vertical-align:middle;
+  
+
+}
+.swiper3  .swiper-wrapper .swiper-slide .one span:nth-child(2){
+  color: rgb(12, 9, 4) !important;
+}
+
+
+
+/* two */
+.swiper3  .swiper-wrapper .swiper-slide .two{
+  width: 100%;
+  padding: 12px;
+  line-height:1rem;
+  display:flex;
+  flex-direction:row;
+  align-items: center;
+justify-content:space-between;
+}
+.swiper3  .swiper-wrapper .swiper-slide .two div{
+
+font-size: 15px;
+
+}
+.swiper3  .swiper-wrapper .swiper-slide .two div p:nth-child(2){
+color:#868590;
+text-decoration: line-through;
+}
+
+
+
+.swiper3  .swiper-wrapper .swiper-slide .two>span{
+vertical-align: middle;
+padding: 0 2px;
+  width:68px;
+  height: 33px;
+  background-color: #ffe7db;
+  line-height:33px;
+ border-radius:4px;
+ font-size:18px;
+ font-weight:500;
+ color: #ff5c35;
+
+ 
+}
+
+.swiper3  .swiper-wrapper .swiper-slide .two>span>svg{
+  width: 16px;
+  height: 16px;
+}
+
+
+
+/* --------تومان--------- */
+.price-label:before {
+    content: "\F06C\00FE0E";
+     font-family: digikala;
+     font-size:24px;
+     color: #868590;
+    
+}
+/* ------------three---------- */
+.swiper3  .swiper-wrapper .swiper-slide .three{
+width: 100%;
+text-align: right;
+  color: #ff5c35;
+  font-size: 16px;
+}
+/* --------four------ */
+.swiper3  .swiper-wrapper .swiper-slide .four{
+  width:90px;
+  height:30px;
+  background-color: #f3f3f4;
+  color: #3d3d4e;
+  margin-right: auto;
+  border-radius: 4px;
+  font-size: 14px;
+   font-weight: 500;
+  text-align: center;
+  line-height: 30px;
+}
+
+
+
+
+
+
+
+
+
+

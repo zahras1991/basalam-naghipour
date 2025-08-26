@@ -1,0 +1,43 @@
+
+@import url(./desk-banner-slider.css);
+@import url(./desk-banner-slider2.css);
+@import url(./desk-bazargardi.css);
+@import url(./desk-brand-slider.css);
+@import url(./desk-flag.css);
+@import url(./desk-footer.css);
+@import url(./desk-ghodrat.css);
+@import url(./desk-header.css);
+@import url(./desk-mute-story.css);
+@import url(./desk-off-box.css);
+@import url(./desk-ours-ghodrat.css);
+@import url(./desk-searchbox.css);
+@import url(./desk-section-off.css);
+@import url(./desk-storyline.css);
+
+@import url(./desk-ghorfe-mainban.css);
+@import url(./desk-ghorfe-amar.css);
+@import url(./desk-ghorfe-positive.css);
+@import url(./desk-ghorfe-sucssesful.css);
+@import url(./desk-ghorfe-begin-ghorfeh.css);
+@import url(./desk-ghorfe-footer.css);
+
+@import url(./desk-household-nav.css);
+@import url(./desk-hosehold-main.css);
+@import url(./desk-household-second-slider.css);
+@import url(./desk-household-footer.css);
+
+
+
+
+
+
+
+
+
+
+.d-none-desk{
+    display:none;
+}
+.d-block{
+    display:inline-block;
+}

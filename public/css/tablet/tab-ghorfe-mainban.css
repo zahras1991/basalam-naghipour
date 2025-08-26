@@ -1,0 +1,130 @@
+/* header */
+.header-ghorfeh{
+
+    height:60px;
+    background-color: rgba(255, 255, 255, 0.226);
+    z-index: 6;
+
+}
+
+
+.header-ghorfeh div{
+  width: 85%;
+  height: 100%;
+  margin: 0 auto;
+ 
+
+}
+.header-ghorfeh div img{
+  width: 50.6px;
+  height: 23px;
+
+}
+
+.header-ghorfeh div .btn-create{
+  width: 130px;
+  height: 36px;
+  background-color:#1c2575;
+  color:#fff;
+  border-radius: 6px;
+  border:unset;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+.opac-div{
+    height:58px;
+     z-index: 4;
+
+   
+}
+/* پایان هدر */
+
+.main-ban{
+ 
+    height:70vh!important;
+    z-index: 5;
+  
+}
+ 
+
+ 
+ 
+ .swiper7 {
+      width: 100%;
+      height:100%!important;
+   
+    }
+    .main-ban .swiper-wrapper h1{
+  width:100%;
+  top:20%;
+  margin:0 auto 12px ;
+  text-align: center;
+  font-size: 32px;
+   font-weight: 700;
+   color: #fff;
+   text-shadow: 10px 10px 30px gray;
+   
+
+
+}
+   .main-ban .swiper-wrapper h2{
+  width:100%;
+  top:40%;
+  margin:0 auto 18px;
+  text-align: center;
+  font-size: 20px;
+   font-weight: 700;
+   color: #fff;
+
+
+}
+.main-ban .swiper-wrapper .btttn{
+  top:60%;
+text-align: center;
+
+
+
+
+
+}
+.main-ban .swiper-wrapper .btn2 {
+ 
+ top: 80%;
+ text-align: center;
+font-size:16px;
+color:#1c2575;
+text-shadow:0 0 2px #fff;
+font-weight:700 ;
+}
+
+.main-ban .swiper-wrapper .btttn .btn-create2{
+   width:208px;
+  height: 48px;
+ border-radius: 8px;
+ border: unset;
+
+ 
+
+  background-color:#1c2575;
+  color:#fff;
+  border-radius:6px;
+  border:unset;
+  font-size: 16px;
+  font-weight: 700;
+  margin:0 auto;
+}
+
+   .swiper7 .swiper-wrapper .swiper-slide {
+      background-position: center;
+      background-size: cover;
+    }
+
+   .swiper7 .swiper-wrapper .swiper-slide img {
+      display: block;
+      height:100%!important;
+     
+      object-fit: cover;
+  
+    }

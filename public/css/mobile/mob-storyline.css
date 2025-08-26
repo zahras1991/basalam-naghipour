@@ -1,0 +1,110 @@
+ .story{
+    width:100%;
+    overflow: hidden;
+   
+ 
+    
+  }
+   .story .swiper4{
+   width: 100%;
+  background-color: #f3f3f4;
+height:130px;
+
+    padding-right: 10px;
+    display:flex;
+    flex-direction: row;
+   
+
+ align-items: center;
+ justify-content: center;
+
+   }
+   .story .swiper4 .swiper-wrapper{
+    width: 100%;
+    padding:15px;
+     display: flex;
+   flex-flow: row wrap;
+  align-items: center;
+  justify-content: space-between;
+
+
+    align-items:center;
+    /* justify-content:space-between; */
+  
+ 
+   }
+  
+.story .swiper4 .swiper-wrapper .swiper-slide{
+   
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    background-color: unset;
+
+    margin-left: 0 !important;
+  
+ 
+
+  }
+.story .swiper4 .swiper-wrapper .swiper-slide>.circle{
+     width: 72px;
+    height: 72px;
+    overflow: hidden;
+    display: inline-block;
+    text-align: center;
+    padding: 0;
+     outline: 2px solid rgb(127, 142, 211);
+     outline-offset: 2px;
+     border-radius: 50%;
+  
+  }
+  .story .swiper4 .swiper-wrapper .swiper-slide  .circle-one{
+   outline: 2px solid #ff5c35;
+  outline-offset: 2px;
+}
+  
+  .story .swiper4 .swiper-wrapper .swiper-slide a img{
+    width:100%;
+    height:115%;
+    object-fit: fill;
+
+   
+    outline-offset: 4px;
+    /* border-radius: 50%; */
+    transition: 200ms;
+    padding-bottom: 10px;
+  }
+ 
+  
+  .story .swiper4 .swiper-wrapper .swiper-slide a span{
+    width: 72px;
+    height: 21px;
+    margin-top:10px;
+    display: inline-block;
+    text-align: center;
+    /* margin-top: 10px; */
+       overflow: hidden;
+   text-align: center;
+ 
+     white-space:nowrap;
+    text-overflow: ellipsis;
+    font-size: 14px;
+    color: black;
+    
+  }
+  
+  .story.swiper4 .swiper-wrapper .swiper-slide a:hover img{
+    outline: 4px solid rgb(26, 77, 134);
+  }
+   .story .swiper4 .swiper-wrapper .swiper-slide .a{
+    font-size:1rem;
+    font-weight: 400;
+    color: #3d3d4e;
+    text-decoration: none;
+   }
+   .story .swiper4 .swiper-wrapper .swiper-slide .b span{
+    font-size: 16px;
+    font-weight: 700;
+    color: #ff5c35;
+   }

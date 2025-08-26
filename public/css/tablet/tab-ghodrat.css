@@ -1,0 +1,89 @@
+.ghodrat {
+  width: 75%;
+ 
+  display: flex;
+  align-items: center;
+margin:20px auto 20px;
+  flex-direction: column;
+  justify-content: center;
+/* column-gap: 10px; */
+  margin-top:30px;
+  background-color: #f3f3f4;
+overflow: hidden!important;
+  position: relative;
+}
+.ghodrat h2{
+    width:90%;
+    height: 24px;
+    margin: 0 auto;
+    margin-bottom: 16px;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: right;
+
+}
+.ghodrat .swiper4 {
+  width: 100%;
+  height:100%;
+ 
+}
+.ghodrat .swiper4 .swiper-wrapper{
+  height:100%;
+  padding: 16px;
+
+  display: flex;
+  flex-direction: row;
+  column-gap: 20px;
+  padding:0 12px 12px;
+  
+
+  
+}
+
+.ghodrat .swiper4 .swiper-wrapper .swiper-slide{
+
+   height:100%;
+   object-fit: cover;
+   background-color: brown;
+    /* overflow: hidden; */
+   position:relative;
+  border-radius: 16px;
+  
+
+
+
+}
+.ghodrat .swiper4 .swiper-wrapper .swiper-slide .play{
+  width: 36px;
+ height: 36px;
+ background-color: rgba(59, 55, 55, 0.664);
+ border-radius: 5px;
+ text-align: center;
+ line-height: 36px;
+ position: absolute;
+ top:50%;
+ left:50%
+
+
+}
+.ghodrat .swiper4 .swiper-wrapper .swiper-slide .play svg:hover{
+   background-color:rgba(59, 55, 55, 0.925);
+}
+
+.ghodrat .swiper4 .swiper-wrapper .swiper-slide .play svg{
+  width: 24px;
+  height: 24px;
+}
+
+
+
+.ghodrat .swiper4 .swiper-wrapper .swiper-slide img{
+  display: block;
+  width:100%;
+  height:100%;
+  object-fit: cover;
+  border-radius: 16px;
+
+
+
+}

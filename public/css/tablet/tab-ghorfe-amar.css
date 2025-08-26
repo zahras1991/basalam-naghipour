@@ -1,0 +1,34 @@
+.amar{
+    height: 293px;
+    margin-top:50vh;
+    padding-top: 32px;
+}
+.amar p{
+    font-size: 14px;
+}
+.amar div div h5 {
+    font-size:18px;
+    font-weight:bolder;
+}
+.amar div div p{
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+
+}
+ .btttn2{
+     width:208px;
+  height: 48px;
+
+
+ 
+
+  background-color:#1c2575;
+  color:#fff;
+  border-radius:6px;
+  border:unset;
+  font-size: 16px;
+  font-weight: 700;
+  margin:24px auto 32px;
+
+}

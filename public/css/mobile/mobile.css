@@ -1,0 +1,33 @@
+@import url(./mob-header.css);
+@import url(./mob-searchbox.css);
+@import url(./mob-banner-slider.css);
+@import url(./mob-brand-slider.css);
+@import url(./mob-section-off.css);
+@import url(./mob-off-box.css);
+@import url(./mob-flag.css);
+@import url(./mob-storyline.css);
+@import url(./mob-banner-slider2.css);
+@import url(./mob-ghodrat.css);
+@import url(./mob-ours-ghodrat.css);
+@import url(./mob-mute-story.css);
+@import url(./mob-bazargardi.css);
+@import url(./mob-footer.css);
+
+@import url(./mob-ghorfe-mainban.css);
+@import url(./mob-ghorfe-amar.css);
+@import url(./mob-ghorfe-positive.css);
+@import url(./mob-ghorfe-sucssesful.css);
+@import url(./mob-begin-ghorfeh.css);
+@import url(./mob-ghorfe-footer.css);
+
+@import url(./mob-household-nav.css);
+@import url(./mob-hosehold-main.css);
+@import url(./mob-household-second-slider.css);
+@import url(./mob-household-footer.css);
+
+
+
+
+.d-none-mob{
+    display:none;
+}

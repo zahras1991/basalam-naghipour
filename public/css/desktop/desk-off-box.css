@@ -1,0 +1,113 @@
+.box {
+  width:75%;
+  height: 239px;
+
+  background-color: #f3f3f4;
+  margin: 35px auto 35px;
+}
+.box .off-h3 {
+  margin: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #252438;
+}
+.box .off-box {
+  width: 320px;
+  height: 197.5px;
+  background-color: white;
+  border-radius: 12px;
+  border: 1px solid #e7e7e9;
+  padding: 15px 15px 0;
+}
+.box .off-box h4 {
+  width: 90%;
+
+  padding: 0px 0px 10px;
+  font-size: 14px;
+  font-weight: 700;
+
+  border-bottom: 1px solid rgb(216, 212, 212);
+}
+.box .off-box span {
+  display: block;
+  font-size: 12px;
+  font-size: 400;
+  color: #6e6d7a;
+  margin: 19px 0;
+}
+.box .off-box .ticket {
+  width: 100%;
+  height: 22px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.box .off-box .ticket svg {
+  width: 1rem;
+  height: 1rem;
+}
+.box .off-box .ticket p {
+  color: #3d3d4e;
+  font-size: 12px;
+  font-weight: 700;
+}
+.box .off-box .button{
+  width:100%;
+  display:flex;
+  direction:row;
+  align-items: center;
+  justify-content:space-between;
+ 
+}
+.box .off-box .button .one{
+  width: 136px;
+  height: 36px;
+  border:2px solid #ff5c35;
+  border-radius: 6px;
+   display: flex;
+   direction: row;
+   align-items: center;
+   justify-content: center;
+   column-gap:10px;
+   position: relative;
+
+}
+
+
+
+.box .off-box .button .one:active{
+  transform: scale(0.97);
+}
+.box .off-box .button .one svg{
+  width: 20px;
+  height: 20px;
+ 
+}
+.box .off-box .button .one span{
+  font-size:12px;
+  color: #ff5c35;
+  font-weight: bolder;
+}
+
+
+.box .off-box .button .two{
+  width: 136px;
+  height: 36px;
+ background-color: #f3f3f4;
+  border-radius: 6px;
+  display: inline-block;
+
+}
+.box .off-box .button .two a{
+  display:block;
+  font-size: 12px;
+  font-weight: 700;
+  color:  #252438;
+  line-height: 36px;
+  text-align: center;
+    text-decoration: none;
+}
+
+
+

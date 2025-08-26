@@ -1,0 +1,59 @@
+.amar{
+    width:88%!important;
+    height:460px;
+    margin-top:70vh;
+    padding-top: 32px;
+}
+.amar p{
+    font-size: 22px;
+}
+.amar .p-amar{
+    width: 100%;
+    height: 211px;
+    margin-bottom: 40px;
+
+  
+}
+.amar .p-amar div{
+    width: 31.6%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap:10px;
+    border: 1px solid #e7e7e9;
+    border-radius: 16px;
+    padding: 24px;
+}
+.amar .p-amar div h5 {
+    text-align: center;
+    font-size:32px;
+    font-weight:bolder;
+}
+.amar div div p{
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+
+}
+ .btttn2{
+     width:208px;
+  height: 48px;
+
+
+ 
+
+  background-color:#1c2575;
+  color:#fff;
+  border-radius:6px;
+  border:unset;
+  font-size: 16px;
+  font-weight: 700;
+  margin:24px auto 32px;
+
+}
+ .btttn2:hover{
+    background-color:#161d5c;
+
+ }

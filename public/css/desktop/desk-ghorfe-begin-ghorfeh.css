@@ -1,0 +1,34 @@
+
+.begin-ghorfe{
+    width:95%!important;
+    padding: 40px 24px;
+    /* padding-top: 80px;
+ 
+    margin:160px auto 80px!important; */
+    background-color:#eaf3fa;
+    border-radius: 16px;
+ 
+  
+   
+}
+.begin-ghorfe p span{
+    font-size: 22px;
+}
+ 
+.begin-ghorfe svg{
+    width: 90%!important;
+}
+
+
+.begin-ghorfe .bbtt{
+    margin-bottom: 0!important;
+}
+
+
+.begin-ghorfe p span:nth-child(2){
+color: #1c2575;
+
+}
+.begin-ghorfe div{
+    margin-bottom:50px;
+}

@@ -1,0 +1,92 @@
+.ours-ghodrat{
+    width:75%;
+    /* height:400px; */
+    padding: 10px;
+    overflow: hidden;
+    margin:10px auto;
+
+}
+.ours-ghodrat h2{
+    width:90%;
+    height: 24px;
+    margin: 0 auto;
+    margin-bottom: 16px;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: right;
+}
+/* ------------slider--------------- */
+.ours-ghodrat .swiper5 {
+  width: 100%;
+  height:100%;
+ 
+}
+.ours-ghodrat .swiper5 .swiper-wrapper{
+  height:90%;
+  /* padding: 16px; */
+
+  display: flex;
+  flex-direction: row;
+
+  padding:0 0 12px;
+  
+
+  
+}
+
+.ours-ghodrat .swiper5 .swiper-wrapper .swiper-slide{
+  /* width: 90%; */
+
+  border-radius: 16px;
+ overflow: hidden;
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+   row-gap:12px;
+  position: relative;
+  z-index: 666;
+
+}
+
+.ours-ghodrat .swiper5 .swiper-wrapper .swiper-slide img {
+  display: block;
+ /* width:100%; */
+  border-radius: 16px;
+  object-fit: cover;
+  border-radius: 10px;
+  position: relative;
+}
+.ours-ghodrat .swiper5 .swiper-wrapper .swiper-slide .play{
+  width: 36px;
+ height: 36px;
+ background-color: rgba(59, 55, 55, 0.664);
+ border-radius: 5px;
+ text-align: center;
+ line-height: 36px;
+ position: absolute;
+ top:50%;
+ left:50%
+
+
+}
+.ours-ghodrat .swiper5 .swiper-wrapper .swiper-slide .play svg:hover{
+   background-color:rgba(59, 55, 55, 0.925);
+}
+
+.ours-ghodrat .swiper5 .swiper-wrapper .swiper-slide .play svg{
+  width: 24px;
+  height: 24px;
+}
+.ours-ghodrat .swiper5 .swiper-wrapper .swiper-slide .caption{
+  width: 100%;
+ font-size: 14px;
+ padding:0 30px 15px;
+ color: aliceblue;
+ text-align: right;
+  background:linear-gradient(to top ,rgba(0, 0, 0, 0.267),rgba(0, 0, 0, 0.171),rgba(0, 0, 0, 0.096));
+  bottom: 0;
+  position: absolute;
+}

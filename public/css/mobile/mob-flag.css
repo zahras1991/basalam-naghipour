@@ -1,0 +1,10 @@
+.flag{
+    width: 95%;
+    height: 241px;
+    margin:30px auto 10px;
+
+}
+.flag img{
+    width: 100%;
+    height: 100%;
+}

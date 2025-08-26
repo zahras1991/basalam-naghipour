@@ -1,0 +1,24 @@
+
+ .top-bannner{
+    width: 100%;
+    height:48.25px;
+
+  
+}
+.top-bannner img{
+    width:100%;
+    height: 100%;
+    object-fit:cover;
+}
+
+.header{
+    width: 100%;
+    height:93.25px;
+   
+
+    background-color: white;
+}
+
+
+
+

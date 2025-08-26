@@ -1,0 +1,73 @@
+.positive{
+    height:382px;
+    background-color:#eaf3fa;
+    padding-bottom:80px ;
+ 
+    position: relative;
+    z-index: 5;
+}
+.positive .caption p{
+ font-size: 16px;
+ font-weight: 700;
+ color: #0d0c22;
+ 
+
+}
+.positive .caption span{
+     font-size: 16px;
+ font-weight: 700;
+ color: #1c2575;
+}
+.positive .swiper8 {
+      width: 100%;
+      height: 100%;
+    }
+
+
+   .positive .swiper8  .swiper-slide {
+    padding: 30px;
+
+      text-align: center;
+      font-size: 18px;
+      display: grid;
+      grid-template-rows:1fr 1fr 1fr;
+      grid-template-columns:0.8fr 6fr;
+      justify-content: center;
+      align-items: center;
+      row-gap:20px;
+      column-gap:10px;
+      
+    }
+     .positive .swiper8  .swiper-slide div{
+        height: 56px;
+            
+        text-align: center;
+      
+     }
+     .positive .swiper8  .swiper-slide .svg{
+        background-color: #fff;
+        border-radius: 8px;
+     }
+     .positive .swiper8  .swiper-slide div h5{
+        font-size: 14px;
+        font-weight:700;
+        margin-top:5px;
+        text-align: right;
+        margin-bottom: 0!important;
+     }
+      .positive .swiper8  .swiper-slide div p{
+          font-size: 14px;
+        font-weight:400;
+        text-align: right;
+        color: #565564;
+        margin-bottom: 0!important;
+      }
+
+
+/* 
+   .positive .swiper8  .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    } */

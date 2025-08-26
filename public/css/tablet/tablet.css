@@ -1,0 +1,29 @@
+@import url(./tab-bazargardi.css);
+@import url(./tab-banner-slider.css);
+@import url(./tab-banner-slider2.css);
+@import url(./tab-brand-slider.css);
+@import url(./tab-flag.css);
+@import url(./tab-footer.css);
+@import url(./tab-ghodrat.css);
+@import url(./tab-header.css);
+@import url(./tab-mute-story.css);
+@import url(./tab-off-box.css);
+@import url(./tab-ours-ghodrat.css);
+@import url(./tab-searchbox.css);
+@import url(./tab-section-off.css);
+@import url(./tab-storyline.css);
+
+@import url(./tab-ghorfe-mainban.css);
+@import url(./tab-ghorfe-amar.css);
+@import url(./tab-ghorfe-positive.css);
+@import url(./tab-ghorfe-sucssesful.css);
+@import url(./tab-ghorfe-begin-ghorfeh.css);
+@import url(./tab-ghorfe-footer.css);
+
+@import url(./tab-household-nav.css);
+@import url(./tab-hosehold-main.css);
+@import url(./tab-household-second-slider.css);
+@import url(./tab-household-footer.css);
+.d-none-tab{
+    display:none;
+}
